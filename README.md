@@ -1,7 +1,7 @@
 *This project has been created as part of the 42 curriculum by tmalpert*
 
 <p align="center">
-  <img src="banner/ft_printf.png" alt="ft_printf" width="100%">
+  <img src="docs/assets/ft_printf.png" alt="ft_printf" width="100%">
 </p>
 
 ## Description
